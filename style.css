@@ -1,0 +1,976 @@
+ *{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background-color: transparent;
+  color: #222;
+  line-height: 1.4;
+}
+
+
+/* LOGO */
+
+.logo {
+  /* display: flex; */
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 0;
+}
+
+.logo a{
+  background-color: transparent;
+  width: 100vw;
+  height: 70vh;
+  padding-left: 15px;
+  margin-left: 20px;
+  font-size: 3.125rem;
+  margin-top: 30px;
+  padding-top: 30px;
+  font-weight: 800;
+}
+
+.logo img{
+  margin: 10px;
+  border-radius: 0.25rem;
+  padding: 0.25rem;
+  height: auto;
+ }
+
+/* NAV BAR */
+
+.navbar{
+  box-shadow:1px 2px 4px black;
+  border: black;
+  /* height: 3px; */
+  width: 100%;
+}
+
+.navbar a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--gap);
+  height: 13vh;
+  align-items: center;
+  background-color: #2a2466;
+  text-decoration: none;
+  color: aliceblue;
+  padding: 0.5rem 0.25rem;
+  list-style-type: none;
+}
+
+.navbar ul{
+  display: flex;
+  gap: 80px;
+  text-decoration: none;
+  font-size: medium;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: 500;
+  background-color: #2a2466;
+  list-style: none;
+}
+
+.navbar i {
+  color: white;
+  align-items: center;
+  margin: 10px;
+  padding: 20px;
+  font-weight: 700;
+}
+
+/* IMAGE */
+
+#background-img{
+  width: 98.8vw;
+  display: block;
+  margin-top: 50px;
+  padding-top: 40px;
+  
+}
+
+.img-div{
+  width: 50%;
+  /* height: auto; */
+  position: relative;
+}
+
+/* HEADING UPPER THE IMAGE */
+
+.heading{
+  position: absolute;
+  top: 30%;
+  left: 70%;
+  right:100%;
+  color: white;
+  font-size: 50px;
+  font-weight: 700;
+  white-space: nowrap;  
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  margin-bottom: 20px;
+  margin-top: 20px;
+  line-height:1.1;
+  text-shadow: rgba(0, 0, 0, 0.8) 4px 4px 4px;
+}
+
+#paragraph{
+ position: absolute;
+ top: 40%;
+ left: 50%;
+ color: white;
+ font-size: 25px;
+ font-weight: 700;
+ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+ white-space: nowrap;
+ margin-bottom: 30px;
+ /* line-height:1.1; */
+ text-shadow: rgba(0, 0, 0, 0.8) 4px 4px 4px;
+}
+
+/* SEARCH BAR  */
+
+.search_carousel{
+  font-size: 22px;
+  /* padding-top: 30px; */
+  padding-bottom: 10px;
+  border: solid 1px #fff;
+  color: white;
+  height: auto;
+  display: flex;
+  margin: 60px;
+  justify-content: center;
+}
+
+.form-control{
+  display: flex;
+  width: 60vw;
+  padding-right: 6px ;
+  padding-bottom: 6px;
+  padding-top: 6px;
+  margin-left: 50px;
+  line-height: 1.42857143;
+  border-radius: 8px;
+  box-shadow: inset 0 1px 1px rgba(0,0,0,0.075);
+  text-align: center;
+  background-color: rgba(0, 0, 0, .7);
+ 
+}
+
+input{
+  max-width: 80vw;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font: inherit;
+  margin: 0;
+  align-items: center;
+  position: absolute;
+  top: 40%;
+  left: 30%;
+}
+
+/* BUTTON */
+
+button{
+  padding-right:3px ;
+  margin-right: 6px;
+  color:white;
+  top: 60;
+  background-color: rgba(0, 0, 0, .2);
+  position: absolute;
+  top: 41%;
+  left: 150%;
+  font-weight: 700;
+  font-size: large;
+  white-space: nowrap;
+
+}
+
+/* FOLLOW US SECTION */
+
+#follow{
+  color: #2a2466;
+  font-weight: 900;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  padding-top: 20px;
+  margin-left: 600px ;
+  /* margin-right: 200px; */
+  /* align-items: center; */
+}
+
+.font-icon {
+  color: #2a2466;
+  font-size: 800;
+  font-weight: 1000;
+  margin-left:553px ;
+} 
+
+/* FACEBOOK ICON */
+.fa-brands{
+  margin: 20px;
+  font-size: x-large;
+  padding-bottom: 20px;
+
+}
+
+/* TWITTER ICON */
+.fa-brands{
+  margin: 20px;
+  font-size: x-large;
+  padding-bottom: 20px;
+
+}
+
+/* ENVALOPE ICON */
+.fa-sharp  {
+  margin: 20px;
+  font-size: x-large;
+  padding-bottom: 20px;
+}
+
+/* HEADING UPPER THE IMAGE   */
+.Editorial-Foreword-Section{
+  background-color: #2a2466;
+  color:white;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+ h1{
+  margin-top: 10px;
+  padding: 30px;
+  text-align: center;
+ }
+
+.paragraph{
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  text-align: center;
+  font-size: 700;
+  font-weight: 400;
+  padding:0px 60px 60px 60px;
+  margin: 0 30px 30px 30px;
+ 
+}
+
+h2 {
+  margin: 30px;
+  padding: 20px;
+  text-align: center;
+  color: #5d5d5d;
+  font-size: 45px;
+  font-weight: 900;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/* TRAVEL FEATURES */
+.travel-features {
+  display: flex;
+  gap: 30px;
+}
+
+.feature-box {
+  width: 30%;        
+  flex-wrap: wrap;
+  text-decoration: none;
+}
+
+.feature-box h4 a {
+  text-decoration: none;
+}
+
+.feature-box img {
+  width:100%;
+  display: block;
+  margin-left: 40px;
+  transition: 0.4s ease;
+}
+
+.feature-box img:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+.feature-box h4 {
+  margin-left: 40px ;
+  margin-top: 20px;
+  font-size: larger;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: 300;
+  font-size: x-large;
+  text-decoration: none;
+}
+
+.feature-box p {
+  margin-left: 40px;
+  margin-top: 10px;
+  font-size: larger;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: 300;
+  color: #383479;
+  margin-bottom: 50px;
+}
+
+/* COUNTRY/ STATE / REGION-GUIDES */
+hr {
+  margin-right: 40px;
+  margin-left: 40px;
+}
+
+.Country-State-Region-Guides {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.Country-State-Region-Guides-box {
+  width: 30%;        
+  text-decoration: none;
+}
+
+.Country-State-Region-Guides-box h4 a {
+  text-decoration: none;
+}
+
+.Country-State-Region-Guides-box img {
+  width:100%;
+  display: block;
+  margin-left: 40px;
+  transition: 0.4s ease;
+}
+
+.Country-State-Region-Guides-box img:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+.Country-State-Region-Guides-box h4 {
+  margin-left: 40px ;
+  margin-top: 20px;
+  font-size: larger;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: 300;
+  font-size: x-large;
+  text-decoration: none;
+}
+
+.Country-State-Region-Guides-box p {
+  margin-left: 40px;
+  margin-top: 10px;
+  font-size: larger;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: 300;
+  color: #383479;
+  margin-bottom: 50px;
+}
+
+/* FOOD AND DRINK */
+hr {
+  margin-right: 40px;
+  margin-left: 40px;
+}
+
+.Food-and-Drink {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.Food-and-Drink-box {
+  width: 30%;        
+  text-decoration: none;
+}
+
+.Food-and-Drink-box h4 a {
+  text-decoration: none;
+}
+
+.Food-and-Drink-box img {
+  width:100%;
+  display: block;
+  margin-left: 40px;
+  transition: 0.4s ease;
+}
+
+.Food-and-Drink-box img:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+.Food-and-Drink-box h4 {
+  margin-left: 40px ;
+  margin-top: 20px;
+  font-size: larger;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: 300;
+  font-size: x-large;
+  text-decoration: none;
+}
+
+.Food-and-Drink-box p {
+  margin-left: 40px;
+  margin-top: 10px;
+  font-size: larger;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: 300;
+  color: #383479;
+  margin-bottom: 50px;
+}
+
+/* CITY GUIDES */
+hr {
+  margin-right: 40px;
+  margin-left: 40px;
+}
+
+.city-guides {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.city-guides-box {
+  width: 30%;        
+  text-decoration: none;
+}
+
+.city-guides-box  h4 a {
+  text-decoration: none;
+}
+
+.city-guides-box  img {
+  width:100%;
+  display: block;
+  margin-left: 40px;
+  transition: 0.4s ease;
+}
+
+.city-guides-box  img:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+.city-guides-box  h4 {
+  margin-left: 40px ;
+  margin-top: 20px;
+  font-size: larger;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: 300;
+  font-size: x-large;
+  text-decoration: none;
+}
+.city-guides-box p {
+  margin-left: 40px;
+  margin-top: 10px;
+  font-size: larger;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: 300;
+  color: #383479;
+  margin-bottom: 50px;
+}
+
+/* FOOTER */
+.footer {
+  background-color:#383479;
+}
+
+.footer h3{
+  color: #fff;
+  width: 70vw;
+  margin-left: 70px;
+  margin-bottom: 20px;
+  padding-top: 20px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.footer p{
+  color: white;
+  width: 90vw;
+  margin-left: 50px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: medium;
+  height: 30vh;
+}
+
+.footer .list-para{
+  width: 40vw;
+}
+
+/* Tablet: 768px - 1024px */
+@media (max-min: 768px)and(max-width:1024px){
+  *{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background-color: transparent;
+}
+
+/* LOGO */
+
+.logo a{
+  background-color: transparent;
+  width: 100vw;
+  height: 10vh;
+  padding-left: 15px;
+  margin-left: 20px;
+  font-size: 3.125rem;
+  margin-top: 30px;
+  padding-top: 30px;
+}
+
+.logo img{
+  width: 10vw;
+  margin: 10px;
+  padding: 10px;
+}
+
+/* NAV BAR */
+
+.navbar{
+  box-shadow:1px 2px 4px black;
+  border: black;
+  height: 3px;
+}
+
+.navbar a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 13vh;
+  /* width: 8vw; */
+  background-color: #2a2466;
+  text-decoration: none;
+  color: aliceblue;
+  list-style-type: none;
+}
+
+.navbar ul{
+  display: flex;
+  gap: 80px;
+  text-decoration: none;
+  font-size: large;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: 500;
+  background-color: #2a2466;
+  list-style: none;
+  margin: 5px;
+  padding: 5px;
+}
+
+.navbar i {
+  color: white;
+  align-items: center;
+  margin: 10px;
+  padding: 20px;
+  font-weight: 700;
+}
+
+/* IMAGE */
+
+#background-img{
+  width: 98.8vw;
+  margin-top: 50px;
+  padding-top: 40px;
+}
+
+.img-div{
+  width: 60vw;
+  position: relative;
+}
+
+/* HEADING UPPER THE IMAGE */
+
+.heading{
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  right:100%;
+  transform: translate(-20%, -30%);
+  color: white;
+  font-size: 50px;
+  font-weight: 700;
+  white-space: nowrap;  
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  margin-bottom: 20px;
+  margin-top: 20px;
+  line-height:1.1;
+  text-shadow: rgba(0, 0, 0, 0.8) 4px 4px 4px;
+}
+
+#paragraph{
+ position: absolute;
+ top: 40%;
+ left: 50%;
+ color: white;
+ font-size: 25px;
+ font-weight: 700;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+ white-space: nowrap;
+ margin-bottom: 30px;
+ line-height:1.1;
+ text-shadow: rgba(0, 0, 0, 0.8) 4px 4px 4px;
+}
+
+/* SEARCH BAR  */
+
+.search_carousel{
+  font-size: 22px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  border: solid 1px #fff;
+  color: white;
+  height: auto;
+
+}
+
+.form-control{
+  display: block;
+  width: 60vw;
+  padding-right: 6px ;
+  padding-bottom: 6px;
+  padding-top: 6px;
+  margin-left: 50px;
+  line-height: 1.42857143;
+  border-radius: 8px;
+  box-shadow: inset 0 1px 1px rgba(0,0,0,0.075);
+  text-align: center;
+  background-color: rgba(0, 0, 0, .7);
+ 
+}
+
+input{
+  max-width: 80vw;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font: inherit;
+  margin: 0;
+  align-items: center;
+  position: absolute;
+  top: 50%;
+  left: 30%;
+}
+
+/* BUTTON */
+
+button{
+  padding-right:3px ;
+  margin-right: 6px;
+  color:white;
+  top: 60;
+  background-color: rgba(0, 0, 0, .2);
+  position: absolute;
+  top: 50.5%;
+  left: 130%;
+  font-weight: 700;
+  font-size: x-large;
+}
+
+/* FOLLOW US SECTION */
+
+#follow{
+  color: #2a2466;
+  font-weight: 900;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  padding-top: 20px;
+  margin-left: 600px ;
+  /* margin-right: 200px; */
+}
+
+.font-icon {
+  color: #2a2466;
+  font-size: 800;
+  font-weight: 900;
+  /* padding-top: 0px; */
+  margin-left:553px ;
+  /* margin-right: 100px;  */
+} 
+
+/* FACEBOOK ICON */
+.fa-brands{
+  margin: 20px;
+  font-size: x-large;
+  padding-bottom: 20px;
+
+}
+
+/* TWITTER ICON */
+.fa-brands{
+  margin: 20px;
+  font-size: x-large;
+  padding-bottom: 20px;
+
+}
+
+/* ENVALOPE ICON */
+.fa-sharp  {
+  margin: 20px;
+  font-size: x-large;
+  padding-bottom: 20px;
+}
+
+/* HEADING UPPER THE IMAGE   */
+.Editorial-Foreword-Section{
+  background-color: #2a2466;
+  color:white;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+ h1{
+  margin-top: 10px;
+  padding: 30px;
+  text-align: center;
+ }
+
+.paragraph{
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  text-align: center;
+  font-size: 700;
+  font-weight: 400;
+  padding:0px 60px 60px 60px;
+  margin: 0 30px 30px 30px;
+ 
+}
+
+h2 {
+  margin: 30px;
+  padding: 20px;
+  text-align: center;
+  color: #5d5d5d;
+  font-size: 45px;
+  font-weight: 900;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/* TRAVEL FEATURES */
+.travel-features {
+  display: flex;
+  gap: 30px;
+}
+
+.feature-box {
+  width: 30%;        
+  flex-wrap: wrap;
+  text-decoration: none;
+}
+
+.feature-box h4 a {
+  text-decoration: none;
+}
+
+.feature-box img {
+  width:100%;
+  display: block;
+  margin-left: 40px;
+  transition: 0.4s ease;
+}
+
+.feature-box img:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+.feature-box h4 {
+  margin-left: 40px ;
+  margin-top: 20px;
+  font-size: larger;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: 300;
+  font-size: x-large;
+  text-decoration: none;
+}
+
+.feature-box p {
+  margin-left: 40px;
+  margin-top: 10px;
+  font-size: larger;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: 300;
+  color: #383479;
+  margin-bottom: 50px;
+}
+
+/* COUNTRY/ STATE / REGION-GUIDES */
+hr {
+  margin-right: 40px;
+  margin-left: 40px;
+}
+
+.Country-State-Region-Guides {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.Country-State-Region-Guides-box {
+  width: 30%;        
+  text-decoration: none;
+}
+
+.Country-State-Region-Guides-box h4 a {
+  text-decoration: none;
+}
+
+.Country-State-Region-Guides-box img {
+  width:100%;
+  display: block;
+  margin-left: 40px;
+  transition: 0.4s ease;
+}
+
+.Country-State-Region-Guides-box img:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+.Country-State-Region-Guides-box h4 {
+  margin-left: 40px ;
+  margin-top: 20px;
+  font-size: larger;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: 300;
+  font-size: x-large;
+  text-decoration: none;
+}
+
+.Country-State-Region-Guides-box p {
+  margin-left: 40px;
+  margin-top: 10px;
+  font-size: larger;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: 300;
+  color: #383479;
+  margin-bottom: 50px;
+}
+
+/* FOOD AND DRINK */
+hr {
+  margin-right: 40px;
+  margin-left: 40px;
+}
+
+.Food-and-Drink {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.Food-and-Drink-box {
+  width: 30%;        
+  text-decoration: none;
+}
+
+.Food-and-Drink-box h4 a {
+  text-decoration: none;
+}
+
+.Food-and-Drink-box img {
+  width:100%;
+  display: block;
+  margin-left: 40px;
+  transition: 0.4s ease;
+}
+
+.Food-and-Drink-box img:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+.Food-and-Drink-box h4 {
+  margin-left: 40px ;
+  margin-top: 20px;
+  font-size: larger;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: 300;
+  font-size: x-large;
+  text-decoration: none;
+}
+
+.Food-and-Drink-box p {
+  margin-left: 40px;
+  margin-top: 10px;
+  font-size: larger;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: 300;
+  color: #383479;
+  margin-bottom: 50px;
+}
+
+/* CITY GUIDES */
+hr {
+  margin-right: 40px;
+  margin-left: 40px;
+}
+
+.city-guides {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.city-guides-box {
+  width: 30%;        
+  text-decoration: none;
+}
+
+.city-guides-box  h4 a {
+  text-decoration: none;
+}
+
+.city-guides-box  img {
+  width:100%;
+  display: block;
+  margin-left: 40px;
+  transition: 0.4s ease;
+}
+
+.city-guides-box  img:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+.city-guides-box  h4 {
+  margin-left: 40px ;
+  margin-top: 20px;
+  font-size: larger;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: 300;
+  font-size: x-large;
+  text-decoration: none;
+}
+.city-guides-box p {
+  margin-left: 40px;
+  margin-top: 10px;
+  font-size: larger;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: 300;
+  color: #383479;
+  margin-bottom: 50px;
+}
+
+/* FOOTER */
+.footer {
+  background-color:#383479;
+}
+
+.footer h3{
+  color: #fff;
+  width: 70vw;
+  margin-left: 70px;
+  margin-bottom: 20px;
+  padding-top: 20px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.footer p{
+  color: white;
+  width: 90vw;
+  margin-left: 50px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: medium;
+  height: 30vh;
+}
+
+.footer .list-para{
+  width: 40vw;
+}
+
